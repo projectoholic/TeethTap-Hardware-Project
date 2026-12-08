@@ -1,0 +1,13 @@
+TeethTap: A Dental Pressure-Based Assistive Communication System with Voice Output
+
+I applied my C programming skills in developing TeethTap, a Dental Pressure-Based Assistive Communication System with Voice Output. The project aims to help individuals who have difficulty communicating verbally by providing a simple pressure-based communication method.
+
+The hardware prototype uses an ESP32 microcontroller, two Force Sensitive Resistors (FSR), a DFPlayer Mini audio module, a microSD card and a speaker. I worked on the embedded programming logic to interface these hardware components and enable communication through pressure inputs.
+
+The FSR sensors detect pressure applied by the user. Based on the duration and combination of pressure inputs, the ESP32 processes the signals and identifies predefined commands such as Need Water, Need Help, Yes and No. I used programming concepts such as conditional statements, variables, functions and serial communication to process sensor inputs and control the output.
+
+The ESP32 communicates with the DFPlayer Mini through UART serial communication at 9600 baud rate. Based on the decoded input, the corresponding pre-recorded audio message is played through the speaker.
+
+During development, I focused on understanding sensor interfacing, microcontroller programming, input processing and communication between hardware modules. I also worked on testing the system and improving the reliability of pressure-based command recognition.
+
+This project helped me gain practical exposure to embedded programming and understand how programming logic can interact with physical hardware to solve real-world problems. It also strengthened my problem-solving, debugging and hardware integration skills.
